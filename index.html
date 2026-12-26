@@ -63,6 +63,41 @@ input{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:0;back
 .sw{position:relative;overflow:hidden}.sw>.row{position:relative;z-index:1;background:var(--bg);touch-action:pan-y;transition:transform .25s cubic-bezier(.22,.8,.3,1)}
 .acts{position:absolute;right:0;top:0;bottom:0;display:flex;align-items:center;gap:8px;padding:0 4px 0 12px;background:var(--bg);box-shadow:inset 0 -1px 0 var(--card)}.acts button{min-width:84px;padding:12px 14px}.acts [data-a=swdel]{background:#b3261e;color:#fff}
 #sheet label{display:flex;gap:10px;padding:8px 0}
+/* ===== skins: Paper, Graphite, Forest ===== */
+.row small.h{display:none}
+:root[data-skin]{--r:14px}
+:root[data-skin=paper]{--bg:#f6f1e8;--grp:#fffdf8;--fg:#2b2622;--mut:#8a8178;--acc:#c8453d;--tint:rgba(200,69,61,.12);--line:rgba(60,40,20,.13);--glass:rgba(246,241,232,.78);--on:#c8453d;--onfg:#fff;--card:#ece4d6}
+:root[data-skin=paper][data-t=dark]{--bg:#1d1a17;--grp:#272320;--fg:#eee7dc;--mut:#9a9086;--acc:#e8665c;--tint:rgba(232,102,92,.18);--line:rgba(255,235,210,.1);--glass:rgba(29,26,23,.78);--on:#e8665c;--onfg:#1d1a17;--card:#332e29}
+:root[data-skin=graphite]{--bg:#f2f2f7;--grp:#fff;--fg:#000;--mut:#8e8e93;--acc:#007aff;--tint:rgba(0,122,255,.12);--line:rgba(60,60,67,.18);--glass:rgba(242,242,247,.78);--on:#007aff;--onfg:#fff;--card:#e5e5ea}
+:root[data-skin=graphite][data-t=dark]{--bg:#000;--grp:#1c1c1e;--fg:#fff;--mut:#98989f;--acc:#0a84ff;--tint:rgba(10,132,255,.22);--line:rgba(84,84,88,.55);--glass:rgba(0,0,0,.75);--on:#0a84ff;--onfg:#fff;--card:#2c2c2e}
+:root[data-skin=forest]{--bg:#eef1ea;--grp:#fbfcf8;--fg:#1c2620;--mut:#76827a;--acc:#2f6b4c;--tint:rgba(47,107,76,.13);--line:rgba(30,50,40,.14);--glass:rgba(238,241,234,.78);--on:#2f6b4c;--onfg:#fff;--card:#e0e6da}
+:root[data-skin=forest][data-t=dark]{--bg:#0c1210;--grp:#161e1a;--fg:#e6eee8;--mut:#8a998f;--acc:#5fbf90;--tint:rgba(95,191,144,.18);--line:rgba(200,230,215,.1);--glass:rgba(12,18,16,.78);--on:#5fbf90;--onfg:#07140d;--card:#1f2a24}
+:root[data-skin] button{background:transparent;color:var(--acc);font-weight:500;transition:transform .12s,background .15s}
+:root[data-skin] button:active{transform:scale(.96);background:var(--tint)}
+:root[data-skin] button.on{background:var(--tint);color:var(--acc)}
+:root[data-skin] header button{background:var(--tint);border-radius:999px;padding:8px 15px}
+:root[data-skin] header h1{font-size:34px;font-weight:700;letter-spacing:-.02em}
+:root[data-skin=paper] header h1,:root[data-skin=paper] .row b{font-family:'Literata',Georgia,serif}
+:root[data-skin] .top{background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 .5px 0 var(--line)}
+:root[data-skin] .top input{background:var(--card);border-radius:12px}
+:root[data-skin] .tabs button[data-a=tab]{background:var(--card);color:var(--fg);border-radius:999px;padding:7px 16px}
+:root[data-skin] .tabs button[data-a=tab].on{background:var(--acc);color:var(--onfg)}
+:root[data-skin] #list{background:var(--grp);border-radius:var(--r);overflow:hidden;margin-top:10px}
+:root[data-skin] .row{padding:13px 18px;border-bottom:.5px solid var(--line);background:transparent}
+:root[data-skin] .sw>.row{background:var(--grp)}
+:root[data-skin] #list>.sw:last-child>.row,:root[data-skin] #list>.row:last-child{border-bottom:0}
+:root[data-skin] .row:active,:root[data-skin] .sw>.row:active{background:var(--tint)}
+:root[data-skin] .row.sl{padding-left:56px}:root[data-skin] .row.d{padding-left:54px}:root[data-skin] .cb{left:16px}
+:root[data-skin] #main>.row{background:var(--grp);border-radius:var(--r);margin-bottom:8px;border-bottom:0}
+:root[data-skin] .row b{font-weight:600;font-size:17px}
+:root[data-skin] .row small.a{display:none}
+:root[data-skin] .row small.h{display:block;margin-top:3px;font-size:13.5px;color:var(--mut)}
+.hash{color:var(--acc);margin-left:8px}.hash:first-child{margin-left:0}
+:root[data-skin] .acts button{background:var(--tint)}:root[data-skin] .acts [data-a=swdel],:root[data-skin] #sbar [data-a=sbdel]{background:#d93a30;color:#fff}
+:root[data-skin] #bar button{background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);color:var(--acc);border-radius:999px;box-shadow:0 0 0 .5px var(--line),0 4px 18px #0003}
+:root[data-skin] #pop,:root[data-skin] #sbar,:root[data-skin] #tools{background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(28px);backdrop-filter:saturate(180%) blur(28px);box-shadow:0 12px 40px #0004,0 0 0 .5px var(--line)}
+:root[data-skin] #pop{border-radius:18px}:root[data-skin] #pop .it{border-radius:12px}:root[data-skin] #pop input{background:var(--card)}
+:root[data-skin] #sheet>div{background:var(--grp)}
 </style></head><body>
 <div id="main"></div>
 <div id="reader"><div id="pages"></div></div>
@@ -95,7 +130,7 @@ function sortSongs(){const m=localStorage.sort||'name-asc',d=m.endsWith('desc')?
 async function load(){bust();songs=await tx('songs','readonly',o=>o.getAll());sortSongs();pls=(await tx('pls','readonly',o=>o.getAll())).sort((a,b)=>collator.compare(a.name,b.name));tags=tags.filter(t=>songs.some(x=>x.tags.includes(t)))}
 // ---- views ----
 function filtered(){const n=q.toLowerCase();return songs.filter(s=>tags.every(t=>s.tags.includes(t))&&(!n||(s.title+' '+s.artist).toLowerCase().includes(n)))}
-const row=(s,x='')=>{const i=`<b>${esc(s.title)}</b><small>${esc([s.artist,...s.tags].filter(Boolean).join(' · '))}</small>`;
+const row=(s,x='')=>{const i=`<b>${esc(s.title)}</b><small class=a>${esc([s.artist,...s.tags].filter(Boolean).join(' · '))}</small><small class=h>${esc(s.artist||'')}${s.tags.map(t=>`<span class=hash>#${esc(t.replace(/\s+/g,''))}</span>`).join('')}</small>`;
  return selMode&&!x?`<div class="row sl${picked.has(s.id)?' picked':''}" data-a=selrow data-id=${s.id}><span class=cb>${picked.has(s.id)?'✓':''}</span>${i}</div>`:`<div class="row${x?' d':''}" data-a=song data-id=${s.id}>${i}${x}</div>`};
 let selMode=false,picked=new Set();
 function sbar(){const b=$('#sbar'),n=picked.size,d=n?'':'disabled';b.style.display=selMode&&view.t=='songs'?'flex':'none';
@@ -198,9 +233,9 @@ const cleanName=s=>s.replace(/[\\/:*?"<>|]/g,'_');
 // ---- theme, text songs ----
 const inv=()=>localStorage.inv!='off';
 const FONTS={system:['System (San Francisco)','-apple-system,system-ui,sans-serif'],inter:['Inter',"'Inter',sans-serif"],atk:['Atkinson Hyperlegible',"'Atkinson Hyperlegible',sans-serif"],lit:['Literata',"'Literata',serif"],lex:['Lexend',"'Lexend',sans-serif"]};
-const THEMES={classic:'Classic',forest:'Forest',ember:'Ember'};
+const THEMES={paper:'Paper',graphite:'Graphite',forest:'Forest',classic:'Classic'};
 function applyTheme(){const g=(k,d)=>localStorage[k]||d,p=g('theme','auto'),d=p=='auto'?matchMedia('(prefers-color-scheme:dark)').matches:p=='dark',h=document.documentElement,f=FONTS[g('font','system')]||FONTS.system;
- h.dataset.t=d?'dark':'light';h.dataset.th=g('th','classic');h.dataset.inv=inv()?'on':'off';
+ h.dataset.t=d?'dark':'light';{const th=g('th','paper');h.dataset.th='classic';if(['paper','graphite','forest'].includes(th))h.dataset.skin=th;else h.removeAttribute('data-skin')}h.dataset.inv=inv()?'on':'off';
  h.style.setProperty('--fs',(+g('fs',28))+'px');h.style.setProperty('--ui',+g('ui',1));h.style.setProperty('--font',f[1])}
 matchMedia('(prefers-color-scheme:dark)').onchange=applyTheme;applyTheme();
 let PI=[];
@@ -216,9 +251,9 @@ const tagsHtml=()=>allTags().map(x=>`<button class="it ${tags.includes(x)?'sel':
 function tabsHtml(){const v=view;return `<button data-a=tab data-v=songs class="${v.t=='songs'?'on':''}">Songs</button><button data-a=tab data-v=pls class="${v.t!='songs'?'on':''}">Setlists</button>`+(v.t=='songs'?`<button data-a=sortmenu>Sort ▾</button><button data-a=tagmenu>Tags${tags.length?' ('+tags.length+')':''} ▾</button>`+tags.map(x=>`<button class=on data-a=untag data-t="${esc(x)}">${esc(x)} ✕</button>`).join(''):'')}
 function refTags(){const r=$('#tabrow');if(r)r.innerHTML=tabsHtml();if($('#list'))list();const p=$('#pop');if(p.style.display=='block'&&p.dataset.k=='tags')p.innerHTML=tagsHtml()}
 function settingsHtml(){const g=(k,d)=>localStorage[k]||d,seg=(k,o,c)=>`<div class=seg>${o.map(([v,l])=>`<button data-a=set data-k=${k} data-v=${v} class="${c==v?'on':''}">${l}</button>`).join('')}</div>`;
- return `<div class=ph>Appearance</div>${seg('theme',[['auto','Auto'],['light','Light'],['dark','Dark']],g('theme','auto'))}<div class=ph>Theme</div>${seg('th',Object.entries(THEMES),g('th','classic'))}<div class=ph>Font</div>`
+ return `<div class=ph>Appearance</div>${seg('theme',[['auto','Auto'],['light','Light'],['dark','Dark']],g('theme','auto'))}<div class=ph>Theme</div>${seg('th',Object.entries(THEMES),['paper','graphite','forest','classic'].includes(g('th','paper'))?g('th','paper'):'paper')}<div class=ph>Font</div>`
  +Object.entries(FONTS).map(([v,f])=>`<button class="it ${g('font','system')==v?'sel':''}" style="font-family:${f[1]}" data-a=set data-k=font data-v=${v}>${f[0]}${g('font','system')==v?' ✓':''}</button>`).join('')
- +`<div class=ph>Song text size</div><div class=seg><button data-a=adj data-k=fs data-d=-4>A−</button><span>${g('fs',28)}</span><button data-a=adj data-k=fs data-d=4>A+</button></div><div class=ph>Interface size</div><div class=seg><button data-a=adj data-k=ui data-d=-.1>−</button><span>${Math.round(g('ui',1)*100)}%</span><button data-a=adj data-k=ui data-d=.1>+</button></div><div class=ph>PDFs in dark mode</div>${seg('inv',[['on','Invert'],['off','Original']],inv()?'on':'off')}<div class=ph>Version 16</div>`}
+ +`<div class=ph>Song text size</div><div class=seg><button data-a=adj data-k=fs data-d=-4>A−</button><span>${g('fs',28)}</span><button data-a=adj data-k=fs data-d=4>A+</button></div><div class=ph>Interface size</div><div class=seg><button data-a=adj data-k=ui data-d=-.1>−</button><span>${Math.round(g('ui',1)*100)}%</span><button data-a=adj data-k=ui data-d=.1>+</button></div><div class=ph>PDFs in dark mode</div>${seg('inv',[['on','Invert'],['off','Original']],inv()?'on':'off')}<div class=ph>Version 17</div>`}
 const extra=()=>{const s=songs.find(x=>x.id==cur);return [['Annotate (draw / notes)',()=>{bar.classList.remove('show');setMode('p')}],...(s.text!=null?[]:[['Convert to editable text',convert],['Replace PDF…',()=>$('#fr').click()]])]};
 // ---- annotations ----
 const NS='http://www.w3.org/2000/svg';let A={s:[],n:[]},mode=null,hist=[];
