@@ -1,6 +1,6 @@
 // Bump the version number whenever you change index.html (also shown in Settings > Version).
-const C='setlist-v17';
-const A=['./','index.html','manifest.json',
+const C='setlist-v18';
+const A=['./','index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png',
 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'];
 const X=['https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;600;700&family=Lexend:wght@400;600&family=Literata:wght@400;600&display=swap'];
