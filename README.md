@@ -4,6 +4,12 @@ Hey all! For full disclosure I built this in Claude (just the chatbot, not in Cl
 
 An offline-first lyrics and chord-chart reader for iPad, installed as a PWA. Songs, setlists and annotations are stored on the device. Version numbers match the cache version in `sw.js`.
 
+## v18: Lyric Stand, ChordPro
+- Renamed to **Lyric Stand**, with a new music-stand icon.
+- **ChordPro** (`.cho`, `.chopro`, `.chordpro`, `.crd`, `.pro`) import, with chords shown above the lyrics. Typed songs with `[G]`-style chords work too.
+- **Transpose & capo** in the song's ⋯ menu, saved per song. Capo changes the chord shapes and keeps the sounding key.
+- Fixed: swipe buttons no longer show through when tapping or scrolling.
+
 ## v17: New look (Paper, Graphite, Forest)
 - New themes, each with light and dark: **Paper** (warm cream, soft red, serif titles), **Graphite** (iPadOS-style grey and blue) and **Forest** (muted sage and deep green). **Classic** keeps the previous look. Paper is the default; choose a theme in Settings, and Auto / Light / Dark still work as before.
 - Songs sit in rounded grouped cards with thin dividers; the pinned header, song-view buttons, menus and bottom bars use frosted glass; most buttons are quiet accent-coloured text with a soft tint when selected; the Songs / Setlists switch is a pill; buttons shrink slightly when pressed.
