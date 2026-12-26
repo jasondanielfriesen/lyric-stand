@@ -4,6 +4,12 @@ Hey all! For full disclosure I built this in Claude (just the chatbot, not in Cl
 
 An offline-first lyrics and chord-chart reader for iPad, installed as a PWA. Songs, setlists and annotations are stored on the device. Version numbers match the cache version in `sw.js`.
 
+## v17: New look (Paper, Graphite, Forest)
+- New themes, each with light and dark: **Paper** (warm cream, soft red, serif titles), **Graphite** (iPadOS-style grey and blue) and **Forest** (muted sage and deep green). **Classic** keeps the previous look. Paper is the default; choose a theme in Settings, and Auto / Light / Dark still work as before.
+- Songs sit in rounded grouped cards with thin dividers; the pinned header, song-view buttons, menus and bottom bars use frosted glass; most buttons are quiet accent-coloured text with a soft tint when selected; the Songs / Setlists switch is a pill; buttons shrink slightly when pressed.
+- Tags show as `#hashtags` under each song title. Layout and behaviour are unchanged.
+- The previous Forest and Ember themes were replaced by the new Forest and the Classic look.
+
 ## v16: Clear of the status-bar blur
 - The back and ⋯ buttons in song view sit lower, level with (or just below) the titles on the Songs and Setlists screens.
 - PDFs and typed lyrics start 10 pixels lower so the first line clears the blur. Existing pen strokes and notes stay aligned with the page.
